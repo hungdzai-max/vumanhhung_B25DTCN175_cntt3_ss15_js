@@ -1,0 +1,17 @@
+body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+        .form-action {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 300px;
+            border: black;
+
+        
